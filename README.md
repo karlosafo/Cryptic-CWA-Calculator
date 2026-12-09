@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
-[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in-Codespaces-181717?logo=github)](https://codespaces.new/CRYPTIC183/Cryptic-CWA-Calculator)
+[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in-Codespaces-181717?logo=github)](https://codespaces.new/karlosafo/Cryptic-CWA-Calculator)
 
 A simple calculator for working out your **Cumulative Weighted Average (CWA)**, the grading system used at universities such as KNUST in Ghana. Enter your courses, marks and credit hours, and it gives you your CWA, a letter grade and your degree classification in seconds.
 
@@ -70,7 +70,7 @@ Click the **Open in Codespaces** badge at the top of this page. GitHub sets ever
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/CRYPTIC183/Cryptic-CWA-Calculator.git
+git clone https://github.com/karlosafo/Cryptic-CWA-Calculator.git
 cd Cryptic-CWA-Calculator
 ```
 
@@ -127,7 +127,7 @@ Cryptic-CWA-Calculator/
 
 ## 👤 Author
 
-**Karl Elorm Osafo** ([@CRYPTIC183](https://github.com/CRYPTIC183))
+**Karl Elorm Osafo** ([@karlosafo](https://github.com/karlosafo))
 Physics with Applied Mathematics student, KNUST
 
 If you find this useful, feel free to ⭐ the repo!
